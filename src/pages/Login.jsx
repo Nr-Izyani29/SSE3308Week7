@@ -46,8 +46,7 @@ export default function Login() {
     <main className="auth-page">
       <div className="auth-card">
         <div className="brand">
-          <span className="brand-icon">✓</span> Task Web App
-        </div>
+          <span className="brand-icon">✓</span> Final Lab: Student Task Web App </div>
 
         <h1>{isRegister ? "Create an account" : "Welcome back"}</h1>
         <p className="subtitle">
