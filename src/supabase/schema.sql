@@ -1,9 +1,3 @@
--- =====================================================================
--- Student Task Web App: Supabase database setup
--- Run in Supabase -> SQL Editor (for a fresh project).
--- Replace "student-task-web-app" if your Firebase project ID is different.
--- =====================================================================
-
 -- 1. Tasks table
 create table public.tasks (
   id uuid primary key default gen_random_uuid(),
